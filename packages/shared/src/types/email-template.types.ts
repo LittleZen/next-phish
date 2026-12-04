@@ -52,7 +52,7 @@ export interface CreateEmailTemplateData {
 
 export interface UpdateEmailTemplateData {
   name: string;
-  subject: string;
+  subject?: string;
   tags: string[];
   html: string;
   design: unknown;

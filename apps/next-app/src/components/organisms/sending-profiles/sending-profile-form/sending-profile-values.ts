@@ -76,5 +76,5 @@ export function updateSendingProfilePayload(
   const { providerType: _providerType, ...fields } =
     createSendingProfilePayload(values);
   void _providerType;
-  return { id, ...fields };
+  return { id, ...fields, envelopeSender: fields.envelopeSender ?? null };
 }

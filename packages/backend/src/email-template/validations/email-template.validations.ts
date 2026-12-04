@@ -38,6 +38,7 @@ export const CreateEmailTemplateCommandSchema = emailTemplateBaseSchema;
 
 export const UpdateEmailTemplateCommandSchema = emailTemplateBaseSchema.extend({
   id: z.string(),
+  subject: emailTemplateBaseSchema.shape.subject.optional(),
 });
 
 export const GetEmailTemplateByIdSchema = z.object({
